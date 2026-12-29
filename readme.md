@@ -1,5 +1,7 @@
 # OpenCore for ASUS H510M
 
+# STOPPED MAINTENANCE DUE TO I NO LONGER OWNED THIS DEVICE
+
 # Device Info
 CPU: Intel i5-10500
 Graphic Card: UHD630
